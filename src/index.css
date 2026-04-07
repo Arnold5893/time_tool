@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Ma+Shan+Zheng&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* Morandi palette */
+  --morandi-rose:    #ffbf8d;
+  --morandi-sage:    #a1fa91;
+  --morandi-steel:   #72bff7;
+  --morandi-sand:    #ffef86;
+  --morandi-lilac:   #c4a2f8;
+  --morandi-blush:   #ff8969;
+  --morandi-mist:    #06acff;
+  --morandi-dusk:    #ff84c8;
+
+  --bg:        #e7e7e7;
+  --surface:   #ffffff;
+  --border:    #2a2a2a;
+  --text:      #1a1a1a;
+  --text-mute: #6b6b6b;
+  --accent:    #e07060;
+
+  --font-sketch: 'Caveat', 'Ma Shan Zheng', cursive;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sketch);
+  font-size: 16px;
+}
+
+/* hand-drawn border utility */
+.sketch-border {
+  border: 2px solid var(--border);
+  border-radius: 4px;
+  box-shadow: 3px 3px 0 var(--border);
+}
+
+.sketch-border-sm {
+  border: 1.5px solid var(--border);
+  border-radius: 3px;
+  box-shadow: 2px 2px 0 var(--border);
+}
+
+/* Sketch button */
+.btn-sketch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 18px;
+  border: 2px solid var(--border);
+  border-radius: 4px;
+  box-shadow: 3px 3px 0 var(--border);
+  background: rgb(255, 255, 255);
+  font-family: var(--font-sketch);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 80ms, box-shadow 80ms;
+  user-select: none;
+}
+.btn-sketch:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--border);
+}
+.btn-sketch:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--border);
+}
+.btn-sketch.primary {
+  background: var(--text);
+  color: rgba(255, 255, 255, 0.911);
+}
+.btn-sketch.danger {
+  background: #e07060;
+  color: white;
+}
+
+/* Sketch input */
+.input-sketch {
+  border: none;
+  border-bottom: 2px solid var(--border);
+  background: transparent;
+  font-family: var(--font-sketch);
+  font-size: 15px;
+  padding: 4px 2px;
+  outline: none;
+  width: 100%;
+  color: var(--text);
+}
+.input-sketch:focus {
+  border-bottom-color: var(--accent);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #ccc; border-radius: 3px; }
